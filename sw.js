@@ -1,5 +1,5 @@
 /* Service worker: офлайн-кэш «оболочки» приложения (cache-first). */
-const CACHE = 'finance-v2';
+const CACHE = 'finance-v3';
 const ASSETS = [
   './',
   './index.html',
